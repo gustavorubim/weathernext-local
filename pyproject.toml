@@ -30,7 +30,7 @@ model = [
   "weathernext @ git+https://github.com/google-deepmind/weathernext.git@89c4b2a77a1c57b328b909c575550fd2e5aadc9c ; sys_platform == 'linux'",
 ]
 dev = [
-  "pytest>=8.4,<9",
+  "pytest>=8.4,<10",
   "pytest-cov>=6.2,<7",
   "ruff>=0.12,<1",
 ]
